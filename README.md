@@ -6,7 +6,7 @@
 
 Entry for the [make.fun bounty "Your Job in 2027: The Sharpest Line"](https://make.fun/bounty/u-quick-wren-74-4139-your-job-in-2027-the-sharpest-8a3be287): one line, a prediction or roast about what AI does to a specific job by 2027.
 
-> By 2027 AI fixes prod before I read the stack trace, and my debugging job is proving the third nine died in the one log line it buried.
+> By 2027 AI will watch 30 fetal heartbeats a night, and my midwife job is owning the one dip it smoothed into the baseline.
 
 ## Run it
 
@@ -14,7 +14,7 @@ Entry for the [make.fun bounty "Your Job in 2027: The Sharpest Line"](https://ma
 python3 main.py
 ```
 
-Writes the line (one sentence, 135 characters) to `/output/entry.txt`.
+Writes the line (one sentence, 122 characters) to `/output/entry.txt`.
 
 ---
 

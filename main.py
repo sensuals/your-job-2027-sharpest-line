@@ -1,24 +1,24 @@
 #!/usr/bin/env python3
 """Your Job in 2027: The Sharpest Line.
 
-Writes one line, a prediction about what AI does to debugging work
+Writes one line, a prediction about what AI does to midwifery
 by 2027, to /output/entry.txt.
 
-The line bets on the third nine. Coding agents already patch prod
-before a human reads the stack trace, and a patch that lands first
-buries the log line that showed why the service died. Uptime is
-counted in nines; 99.9 percent leaves about 43 minutes of downtime
-a month. By 2027 the debugging job is no longer finding the cause
-while it happens; it is proving, from the one log line the fix
-buried, that the third nine died there.
+The line bets on the baseline. A fetal monitor draws the baby's
+heart rate as a trace, and the midwife reads it against the
+baseline: a dip below that line, a deceleration, is the signal
+that the baby is in trouble. Monitoring software already smooths
+and classifies those traces, and smoothing can flatten the one
+dip that mattered into the baseline it was measured against.
+By 2027 the AI watches every trace on the ward, and the midwife
+owns the one dip it smoothed away.
 """
 
 import os
 
 LINE = (
-    "By 2027 AI fixes prod before I read the stack trace, and my "
-    "debugging job is proving the third nine died in the one log "
-    "line it buried."
+    "By 2027 AI will watch 30 fetal heartbeats a night, and my "
+    "midwife job is owning the one dip it smoothed into the baseline."
 )
 
 
