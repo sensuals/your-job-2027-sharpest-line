@@ -4,18 +4,21 @@
 Writes one line, a prediction about what AI does to debugging work
 by 2027, to /output/entry.txt.
 
-The line bets on evidence. Coding agents already patch a failing
-test before a human reads the stack trace, and a patch that lands
-first buries the trace that showed why the bug happened. By 2027
-the debugging job is no longer finding the cause; it is asking
-what evidence the fix buried on its way to green.
+The line bets on the third nine. Coding agents already patch prod
+before a human reads the stack trace, and a patch that lands first
+buries the log line that showed why the service died. Uptime is
+counted in nines; 99.9 percent leaves about 43 minutes of downtime
+a month. By 2027 the debugging job is no longer finding the cause
+while it happens; it is proving, from the one log line the fix
+buried, that the third nine died there.
 """
 
 import os
 
 LINE = (
-    "By 2027 AI will fix my bugs before I read the stack trace, "
-    "and my debugging job is to ask what evidence the fix buried."
+    "By 2027 AI fixes prod before I read the stack trace, and my "
+    "debugging job is proving the third nine died in the one log "
+    "line it buried."
 )
 
 
